@@ -44,6 +44,14 @@ datagrids:
                 type: url
                 route: oro_authorize_net_payment_profile_frontend_delete
                 params: [ id ]
+            update_aria_label:
+                type: translatable
+                key: oro.authorize_net.frontend.payment_profile.datagrid.action.update.aria_label
+                params: [ name ]
+            delete_aria_label:
+                type: translatable
+                key: oro.authorize_net.frontend.payment_profile.datagrid.action.delete.aria_label
+                params: [ name ]
         sorters:
             columns:
                 name:
@@ -57,11 +65,13 @@ datagrids:
             update:
                 type: navigate
                 label: oro.grid.action.update
+                ariaLabel: update_aria_label
                 link: update_link
                 icon: pencil
             delete:
                 type: ajaxdelete
                 label: oro.grid.action.delete
+                ariaLabel: delete_aria_label
                 link: delete_link
                 icon: trash
 

@@ -130,6 +130,9 @@ oro:
                         entity_grid_all_view_label: All Credit Card Profiles
                     echeck:
                         entity_grid_all_view_label: All Bank Account Profiles
+                    action:
+                        update.aria_label: 'Edit %name% payment profile'
+                        delete.aria_label: 'Delete %name% payment profile'
                 form:
                     fields:
                         default.label: 'Set as default'
